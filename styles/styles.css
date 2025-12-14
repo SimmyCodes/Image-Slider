@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    color: rgb(255, 14, 219);
+    background-color: black;
+}
+
+#slider{
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+button{
+    padding: 20px 20px;
+    margin: 20px 20px;
+    cursor: pointer;
+    background-color: white;
+    color: rgb(255, 14, 219);
+    border: none;
+    border-radius: 25px;
+
+}
